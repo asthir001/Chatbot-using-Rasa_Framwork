@@ -1,0 +1,131 @@
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+intents:
+- start
+- events
+- about_us
+- schedule
+- select_info
+- select_schedule
+- goodbye
+- affirm
+- bot_challenge
+- register
+- done
+- name
+- email
+- otp
+- wrong_otp
+
+responses:
+  utter_start:
+  - buttons:
+    - payload: Tell About yourself
+      title: About US
+    - payload: Show me the events
+      title: Description of Event
+    - payload: Schedule of the events
+      title: Schedule of the Event
+    text: How may I help u ☺☺
+
+  utter_display_schedule:
+  - buttons:
+    - payload: Sched MOVIE POSTER
+      title: MOVIE POSTER
+    - payload: Sched CODE RACE
+      title: CODE RACE
+    - payload: Sched WEBVERSE
+      title: WEBVERSE
+    - payload: Sched TRAPPED
+      title: TRAPPED
+    - payload: Sched TYPEWRITER
+      title: TYPEWRITER
+    - payload: Sched FUNWIN
+      title: FUNWIN
+    - payload: Sched PUBG
+      title: PUBG
+    - payload: Sched COUNTER STRIKE 1.6
+      title: COUNTER STRIKE 1.6
+    - payload: Sched NEED FOR SPEED
+      title: NEED FOR SPEED
+    - payload: Sched QUIZZARD
+      title: QUIZZARD
+    text: "Select one event for which you want the schedule"
+
+  utter_display_info:
+  - buttons:
+    - payload: info about MOVIE POSTER
+      title: MOVIE POSTER
+    - payload: info about CODE RACE
+      title: CODE RACE
+    - payload: info about WEBVERSE
+      title: WEBVERSE
+    - payload: info about TRAPPED
+      title: TRAPPED
+    - payload: info about TYPEWRITER
+      title: TYPEWRITER
+    - payload: info about FUNWIN
+      title: FUNWIN
+    - payload: info about PUBG
+      title: PUBG
+    - payload: info about COUNTER STRIKE 1.6
+      title: COUNTER STRIKE 1.6
+    - payload: info about NEED FOR SPEED
+      title: NEED FOR SPEED
+    - payload: info about QUIZZARD
+      title: QUIZZARD
+    text: "Select one event which You like"
+  utter_ask_name:
+    - text: Your name?
+  utter_ask_email:
+   - text: Your Mail id please ?
+  utter_ask_event:
+    - text: Name of the event for which u want to register ?
+  utter_goodbye:
+  - text: "Bye, have a good day :)"
+  utter_iamabot:
+  - text: I am a bot, powered by Techvanza, Created by Asthir Kushwaha.
+  utter_user_choose_about:
+  - text: "As it is rightly said by Matt Mullenweg,'Technology is best when it bring people together'.\n
+    Usha Pravin Gandhi's TECHVANZA is the first ever I.T. fest held by their own I.T. department. A platform that showcases the power of information technology that I.T. department leads. Our fest adopts a particular theme and organizes various events related to it. This is the fest of the college that unbars the students from all colleges irrespective of their fields/specifications, thus providing a great oppurtunity to mingle and connect with others from various box of life."
+  utter_affirm:
+  - text: "Thank you.\nWhat else I can do for u "
+  utter_confirm_event:
+  - buttons:
+    - payload: proceed with the event
+      title: Yes
+    - payload: Tell about other events
+      title: No
+    text: Would u like to register for the event
+  utter_confirm_schedule:
+  - buttons:
+    - payload: Confirm with the Schedule
+      title: Yes
+    - payload: show scheudle other schedules
+      title: No
+    text: For Registraion Click on the button
+  utter_otp:
+  - text: Please Enter 4 digit otp !!
+  utter_wrong_otp:
+  - text: "Oops !!\nOTP doesn't match please try Again 😶😶 "
+
+actions:
+- utter_start
+- utter_display_schedule
+- utter_display_info
+- utter_goodbye
+- utter_iamabot
+- utter_user_choose_about
+- utter_affirm
+- user_select_schedule
+- user_select_info
+- utter_confirm_event
+- utter_confirm_schedule
+- utter_ask_name
+- utter_ask_email
+- registration
+- utter_otp
+- otp
+- utter_wrong_otp
+
